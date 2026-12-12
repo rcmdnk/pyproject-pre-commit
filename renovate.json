@@ -11,6 +11,9 @@
   "automergeStrategy": "rebase",
   "commitBodyTable": true,
   "schedule": ["before 3am on Monday"],
+  "vulnerabilityAlerts": {
+    "enabled": false
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
